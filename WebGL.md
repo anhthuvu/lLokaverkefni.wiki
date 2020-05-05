@@ -2,7 +2,7 @@
 * https://anhthuvu.github.io/prototype1/
 
 ## Unit2:
-* Prototype 
+* https://anhthuvu.github.io/prototype2/
 
 ## Unit3:
 * Prototype 
