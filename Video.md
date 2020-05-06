@@ -8,4 +8,4 @@
 
 ## Unit3:
 * Prototype http://youtu.be/IdZTttkakwg?hd=1
-* Challenge
+* Challenge http://youtu.be/YX6MLoY_rbg?hd=1
