@@ -4,7 +4,7 @@
 
 ## Unit2:
 * Prototype http://youtu.be/fRTTjJ6PBSg?hd=1
-* Challenge
+* Challenge http://youtu.be/WGBon_Kq9oY?hd=1
 
 ## Unit3:
 * Prototype 
